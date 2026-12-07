@@ -6,21 +6,35 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 1 |
+| 2 | 3 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [constructive algorithms](#constructive-algorithms) (1)
 - [greedy](#greedy) (1)
+- [math](#math) (1)
 
 ---
+
+### constructive algorithms
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/iamnilesh02/codeforces_solutions/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 
 ### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/iamnilesh02/codeforces_solutions/blob/HEAD/2294/A%20-%20Domino%20String/solution.cpp) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/iamnilesh02/codeforces_solutions/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 
 ---
 
